@@ -1,0 +1,75 @@
+{
+  "name": "ecosat-cubesat-project",
+  "version": "1.0.0",
+  "description": "EcoSat: A CubeSat System for Monitoring Space Debris and Reducing Orbital Pollution",
+  "main": "software/debris_detection.py",
+  "scripts": {
+    "test": "python -m pytest tests/",
+    "lint": "flake8 software/",
+    "simulation": "python simulation/orbital_mechanics.py",
+    "analysis": "python data/analysis_tools.py",
+    "docs": "mkdocs serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/university/ecosat-cubesat"
+  },
+  "keywords": [
+    "cubesat",
+    "space-debris",
+    "laser-ablation",
+    "orbital-mechanics",
+    "space-sustainability",
+    "satellite-tracking",
+    "debris-removal"
+  ],
+  "author": "EcoSat Research Team",
+  "license": "MIT",
+  "dependencies": {
+    "python": ">=3.8",
+    "numpy": ">=1.21.0",
+    "scipy": ">=1.7.0",
+    "opencv-python": ">=4.5.0",
+    "matplotlib": ">=3.4.0",
+    "pandas": ">=1.3.0",
+    "scikit-learn": ">=0.24.0",
+    "astropy": ">=4.3.0",
+    "skyfield": ">=1.40",
+    "h5py": ">=3.3.0",
+    "pytest": ">=6.0.0",
+    "flake8": ">=3.9.0"
+  },
+  "devDependencies": {
+    "mkdocs": ">=1.2.0",
+    "mkdocs-material": ">=7.0.0",
+    "jupyter": ">=1.0.0",
+    "notebook": ">=6.4.0"
+  },
+  "engines": {
+    "python": ">=3.8"
+  },
+  "project_structure": {
+    "hardware/": "Hardware specifications and designs",
+    "software/": "Flight software and ground systems",
+    "simulation/": "Orbital mechanics and mission simulations",
+    "data/": "Sample data and analysis tools", 
+    "mission/": "Mission planning and operations",
+    "documentation/": "Technical documentation and reports",
+    "research/": "Scientific papers and references",
+    "tests/": "Unit tests and validation",
+    "tools/": "Development and analysis utilities"
+  },
+  "mission_parameters": {
+    "spacecraft_type": "3U CubeSat",
+    "mass": "4.0 kg",
+    "orbit_altitude": "500 km",
+    "mission_duration": "24 months",
+    "launch_target": "Q2 2026"
+  },
+  "contact": {
+    "principal_investigator": "Dr. Sarah Mitchell",
+    "technical_lead": "Dr. James Rodriguez",
+    "email": "ecosat@university.edu",
+    "website": "https://ecosat.university.edu"
+  }
+}
